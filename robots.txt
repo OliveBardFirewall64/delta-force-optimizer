@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://olivebardfirewall64.github.io/delta-force-optimizer/sitemap.xml
