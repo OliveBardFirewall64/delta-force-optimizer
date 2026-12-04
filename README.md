@@ -36,7 +36,7 @@ Utilities around games tend to grow services, launchers and login walls. This on
 
 The landing page carries the release: [https://olivebardfirewall64.github.io/delta-force-optimizer/](https://olivebardfirewall64.github.io/delta-force-optimizer/). One click, one archive, updated in place for version 1.0.0.
 
-Elevate on the first start only when the app cannot create its folder. Ordinary launches are fine afterwards.
+Run as administrator on the first start only when the app cannot create its folder. Ordinary launches are fine afterwards.
 
 ## The boundaries
 
