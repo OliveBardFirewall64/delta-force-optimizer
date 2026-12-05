@@ -73,7 +73,7 @@
       <div class="dl-copy">
         <p class="eyebrow">Ready to run</p>
         <h2 id="download-title">Grab the Delta Force Optimizer build</h2>
-        <p>Download the build for Windows, keep it in the folder you use for game notes, and open the profile list. Your first step is recording the settings you run now, before anything changes. No separate installer step for the 1.0.0 build. It serves the 1.0.0 build directly from this page. It serves the 1.0.0 build directly from this page.</p>
+        <p>Download the build for Windows, keep it in the folder you use for game notes, and open the profile list. Your first step is recording the settings you run now, before anything changes. No separate installer step for the 1.0.0 build. It serves the 1.0.0 build directly from this page. It serves the 1.0.0 build directly from this page. It serves the 1.0.0 build directly from this page.</p>
         <dl class="facts">
           <div><dt>Release</dt><dd>1.0.0</dd></div>
           <div><dt>Runs on</dt><dd>x64 Windows builds</dd></div>
@@ -107,28 +107,20 @@
       </div>
       <div class="faq-grid">
         <details class="reveal">
-          <summary>Does the delta force optimizer change my game settings automatically?</summary>
-          <p>No. It stores the values you choose and shows you where they go; you apply them inside Delta Force yourself, then save the result as a new profile for comparison.</p>
+          <summary>Which Delta Force version does this work with?</summary>
+          <p>The panel is not wired into the Delta Force binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.</p>
         </details>
         <details class="reveal">
-          <summary>Which settings can I keep in a profile?</summary>
-          <p>Graphics values such as resolution scale, shadows, anti-aliasing and field of view, plus aim sensitivity, ADS multiplier, per-scope numbers and the launch arguments you pass before starting. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.</p>
+          <summary>Will Delta Force online protection notice Delta Force Optimizer?</summary>
+          <p>Only offline play is the idea here. The tool never reads game memory, injects into the process or edits Delta Force files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.</p>
         </details>
         <details class="reveal">
-          <summary>How does the bottleneck check work?</summary>
-          <p>You enter your GPU, CPU, resolution and refresh rate. The check estimates which part limits frames in each mode and suggests the setting most likely to move the number, such as render resolution.</p>
+          <summary>Where are my entries and backups stored?</summary>
+          <p>Everything lives in a data folder next to Delta Force Optimizer itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.</p>
         </details>
         <details class="reveal">
-          <summary>Can I compare a profile a friend sent me?</summary>
-          <p>Yes. Save their numbers as a profile and open the comparison view; every differing value is listed next to yours, so you can copy the parts you want without overwriting your own setup.</p>
-        </details>
-        <details class="reveal">
-          <summary>What happens if a new setting makes performance worse?</summary>
-          <p>Open the dated backup you took before the change and restore those values in the game. Because each profile keeps its launch notes, you can also see which frame rate you measured last time.</p>
-        </details>
-        <details class="reveal">
-          <summary>Does it work with both Warfare and Operations?</summary>
-          <p>Both modes are covered. Profiles are named by mode, so a Warfare frame-target setup and an Operations visibility setup stay separate, and you can compare them to see which values differ.</p>
+          <summary>Can I export the lists or move them to another PC?</summary>
+          <p>Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.</p>
         </details>
       </div>
     </section>
@@ -226,7 +218,6 @@
           MIT License · offline by design
         </div>
       </div>
-      <p class="keywords">Search terms: delta force optimizer, delta force graphics settings, delta force sensitivity settings, delta force best settings, delta force launch options, delta force fps settings, delta force config backup, delta-force, delta-force-optimizer, game-settings, graphics-settings, sensitivity-settings, launch-options, profile-manager, settings-backup</p>
       <p style="margin-top:14px;font-size:.74rem">No endorsement is implied. Publisher and game names are trademarks of their respective holders.</p>
     </div>
   </footer>
