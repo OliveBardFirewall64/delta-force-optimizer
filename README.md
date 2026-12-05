@@ -10,10 +10,7 @@
 </div>
 
 <div align="center">
-<a href="https://olivebardfirewall64.github.io/delta-force-optimizer/"><img src="assets/screenshots/panel-main.png" alt="Delta Force Optimizer — concept of the main panel window" width="920"></a>
-<br>
-<a href="https://olivebardfirewall64.github.io/delta-force-optimizer/"><img src="assets/screenshots/panel-export.png" alt="Delta Force Optimizer — concept of the export and history window" width="920"></a>
-<p><em>Concept interface renders, drawn for this page — not live screenshots of the app.</em></p>
+<a href="https://olivebardfirewall64.github.io/delta-force-optimizer/"><img src="assets/hero.svg" alt="Delta Force Optimizer preview banner" width="920"></a>
 </div>
 
 ## The short version
