@@ -10,7 +10,10 @@
 </div>
 
 <div align="center">
-<a href="https://olivebardfirewall64.github.io/delta-force-optimizer/"><img src="assets/hero.svg" alt="Delta Force Optimizer panel preview" width="920"></a>
+<a href="https://olivebardfirewall64.github.io/delta-force-optimizer/"><img src="assets/screenshots/panel-main.png" alt="Delta Force Optimizer — concept of the main panel window" width="920"></a>
+<br>
+<a href="https://olivebardfirewall64.github.io/delta-force-optimizer/"><img src="assets/screenshots/panel-export.png" alt="Delta Force Optimizer — concept of the export and history window" width="920"></a>
+<p><em>Concept interface renders, drawn for this page — not live screenshots of the app.</em></p>
 </div>
 
 ## The short version
@@ -71,34 +74,24 @@ The limits are intentional. Offline, single-player, your files - anything else i
 ## Before you ask
 
 <details>
-<summary>Does the delta force optimizer change my game settings automatically?</summary>
+<summary>Which Delta Force version does this work with?</summary>
 
-No. It stores the values you choose and shows you where they go; you apply them inside Delta Force yourself, then save the result as a new profile for comparison.
+The panel is not wired into the Delta Force binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.
 </details>
 <details>
-<summary>Which settings can I keep in a profile?</summary>
+<summary>Will Delta Force online protection notice Delta Force Optimizer?</summary>
 
-Graphics values such as resolution scale, shadows, anti-aliasing and field of view, plus aim sensitivity, ADS multiplier, per-scope numbers and the launch arguments you pass before starting. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+Only offline play is the idea here. The tool never reads game memory, injects into the process or edits Delta Force files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.
 </details>
 <details>
-<summary>How does the bottleneck check work?</summary>
+<summary>Where are my entries and backups stored?</summary>
 
-You enter your GPU, CPU, resolution and refresh rate. The check estimates which part limits frames in each mode and suggests the setting most likely to move the number, such as render resolution.
+Everything lives in a data folder next to Delta Force Optimizer itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.
 </details>
 <details>
-<summary>Can I compare a profile a friend sent me?</summary>
+<summary>Can I export the lists or move them to another PC?</summary>
 
-Yes. Save their numbers as a profile and open the comparison view; every differing value is listed next to yours, so you can copy the parts you want without overwriting your own setup.
-</details>
-<details>
-<summary>What happens if a new setting makes performance worse?</summary>
-
-Open the dated backup you took before the change and restore those values in the game. Because each profile keeps its launch notes, you can also see which frame rate you measured last time.
-</details>
-<details>
-<summary>Does it work with both Warfare and Operations?</summary>
-
-Both modes are covered. Profiles are named by mode, so a Warfare frame-target setup and an Operations visibility setup stay separate, and you can compare them to see which values differ.
+Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.
 </details>
 
 ## Disclaimer
