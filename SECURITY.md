@@ -1,6 +1,6 @@
 # Security
 
-Delta Force Settings Optimizer is a local, offline utility. It does not collect analytics and does not
+Delta Force Optimizer is a local, offline utility. It does not collect analytics and does not
 send game data anywhere.
 
 ## Reporting
